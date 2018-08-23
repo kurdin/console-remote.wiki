@@ -83,11 +83,21 @@ let b = 'Buzz';
       (i % 5) < 1 ? b : i
     );
 });
-
-## es6 one liner
-```js 
-
-for(let i = 1; i++ < 100;) console.log(`${i} ${i % 3 ? '' : 'Fizz'}${i % 5 ? '' : 'Buzz'}`)
-
 ```
+## Nice to read
+
+```js 
+for(let i = 0; i++ < 100;) {
+  let a = i % 3 === 0 ? 'Fizz' : '';
+  let b = i % 5 === 0 ? 'Buzz' : '';
+  console.log(`${a}${b}` || i);
+}
+```
+
+
+
+
+
+
+
 
